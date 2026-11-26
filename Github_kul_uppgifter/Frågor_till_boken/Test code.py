@@ -245,3 +245,24 @@
 #    print("Inget vitt tecken")
 
 ##################################################################
+
+#uppgift 6.1
+
+#l1 = []
+#number = 2
+#number2 = 0 
+
+#for x in range (10):
+ #   number2 = 3 * number
+  #  number = number + 2
+   # l1.append(number2)
+    #print(l1)
+
+#################################################################
+#import random
+
+#l1 = []
+
+#for x in range (100):
+#    random_number = random.randint(1,10000)
+#    l1.append(random_number)
